@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CMC Performance Cars | Car Air Con Regas &amp; Service in Northampton</title>
+<meta name="description" content="Car air conditioning regas, leak testing and performance checks in Northampton. AC recharge from £59. Call 0758 813 1003 to book.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "CMC Performance Cars",
+  "image": "",
+  "telephone": ["+447588131003", "+447476224532"],
+  "priceRange": "£49-£59",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "27 Ross Road",
+    "addressLocality": "Northampton",
+    "postalCode": "NN5 5AX",
+    "addressCountry": "GB"
+  },
+  "areaServed": "Northampton",
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": { "@type": "Service", "name": "AC Gas Recharge (Regas)" },
+      "priceCurrency": "GBP",
+      "price": "59",
+      "priceSpecification": { "@type": "PriceSpecification", "minPrice": "59", "priceCurrency": "GBP" }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": { "@type": "Service", "name": "System Pressure Check" },
+      "priceCurrency": "GBP",
+      "price": "49"
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": { "@type": "Service", "name": "Leak Test" },
+      "priceCurrency": "GBP",
+      "price": "49"
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": { "@type": "Service", "name": "Performance Check" },
+      "priceCurrency": "GBP",
+      "price": "49"
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --navy:#12161d;
+    --navy-2:#1a212c;
+    --ice:#7ec8e3;
+    --ice-dim:#4f7f92;
+    --amber:#e8552f;
+    --paper:#f2f4f6;
+    --steel:#8b95a5;
+    --line:#2a323f;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--navy);
+    color:var(--paper);
+    font-family:'Work Sans', sans-serif;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.disp{
+    font-family:'Barlow Condensed', sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.01em;
+    line-height:1.02;
+  }
+  .mono{font-family:'Space Mono', monospace;}
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:1120px; margin:0 auto; padding:0 24px;}
+
+  /* vent-fin signature pattern */
+  .fins{
+    position:absolute; inset:0;
+    background:repeating-linear-gradient(
+      115deg,
+      transparent 0 26px,
+      rgba(126,200,227,0.06) 26px 27px
+    );
+    pointer-events:none;
+  }
+
+  /* ---- Header ---- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(18,22,29,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex; align-items:center; justify-content:space-between; padding:16px 24px;}
+  .brand{font-family:'Barlow Condensed', sans-serif; font-weight:800; font-size:1.5rem; letter-spacing:0.03em; text-transform:uppercase;}
+  .brand span{color:var(--ice);}
+  .nav-links{display:flex; gap:28px; font-size:0.92rem; letter-spacing:0.02em;}
+  .nav-links a{color:var(--steel); transition:color .2s;}
+  .nav-links a:hover{color:var(--ice);}
+  .call-pill{
+    display:flex; align-items:center; gap:8px;
+    background:var(--amber); color:var(--paper);
+    padding:9px 18px; border-radius:999px;
+    font-weight:600; font-size:0.9rem;
+    white-space:nowrap;
+  }
+  .call-pill:hover{background:#ff6b3f;}
+  @media (max-width:760px){ .nav-links{display:none;} }
+
+  /* ---- Hero ---- */
+  .hero{
+    position:relative; overflow:hidden;
+    padding:88px 0 76px;
+    background:linear-gradient(180deg, var(--navy) 0%, var(--navy-2) 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:10px;
+    color:var(--amber); font-family:'Space Mono',monospace; font-size:0.8rem;
+    letter-spacing:0.12em; text-transform:uppercase; margin-bottom:22px;
+  }
+  .eyebrow::before{content:""; width:8px; height:8px; background:var(--amber); border-radius:50%; box-shadow:0 0 0 4px rgba(232,85,47,0.18);}
+  .hero h1{
+    font-size:clamp(2.6rem, 6vw, 4.6rem);
+    font-weight:800;
+    max-width:820px;
+  }
+  .hero h1 .cool{color:var(--ice);}
+  .hero p.lead{
+    margin-top:22px; max-width:560px;
+    color:var(--steel); font-size:1.08rem;
+  }
+  .hero-cta{display:flex; flex-wrap:wrap; gap:16px; margin-top:36px;}
+  .btn-primary{
+    background:var(--ice); color:var(--navy);
+    padding:15px 30px; border-radius:6px;
+    font-weight:600; font-size:1rem;
+  }
+  .btn-primary:hover{background:#9fd7ec;}
+  .btn-secondary{
+    border:1px solid var(--line); color:var(--paper);
+    padding:15px 30px; border-radius:6px; font-weight:500;
+  }
+  .btn-secondary:hover{border-color:var(--ice); color:var(--ice);}
+  .hero-meta{
+    margin-top:56px; display:flex; gap:36px; flex-wrap:wrap;
+    font-family:'Space Mono',monospace; font-size:0.82rem; color:var(--steel);
+  }
+  .hero-meta strong{color:var(--paper); display:block; font-size:1.4rem; font-family:'Barlow Condensed',sans-serif; font-weight:700;}
+
+  /* ---- Gauge signature element ---- */
+  .gauge-strip{
+    position:relative;
+    height:6px; width:100%;
+    background:linear-gradient(90deg, var(--amber) 0%, #d9862f 30%, var(--ice-dim) 65%, var(--ice) 100%);
+  }
+
+  /* ---- Section shared ---- */
+  section{padding:80px 0;}
+  .section-head{max-width:640px; margin-bottom:48px;}
+  .tag{
+    font-family:'Space Mono',monospace; font-size:0.78rem; letter-spacing:0.12em;
+    text-transform:uppercase; color:var(--ice); margin-bottom:14px; display:block;
+  }
+  .section-head h2{font-size:clamp(1.9rem, 3.6vw, 2.6rem);}
+  .section-head p{color:var(--steel); margin-top:14px;}
+
+  /* ---- Problem row ---- */
+  .problem{background:var(--navy-2); border-bottom:1px solid var(--line);}
+  .problem-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:28px;}
+  .problem-card{border:1px solid var(--line); border-radius:8px; padding:26px;}
+  .problem-card .num{font-family:'Space Mono',monospace; color:var(--amber); font-size:0.85rem;}
+  .problem-card h3{font-size:1.35rem; margin:12px 0 8px; text-transform:none; font-weight:600; font-family:'Work Sans',sans-serif;}
+  .problem-card p{color:var(--steel); font-size:0.95rem;}
+  @media (max-width:760px){ .problem-grid{grid-template-columns:1fr;} }
+
+  /* ---- Services / pricing ---- */
+  .services-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:20px;}
+  .service-card{
+    position:relative; overflow:hidden;
+    border:1px solid var(--line); border-radius:10px;
+    padding:28px 24px; background:var(--navy-2);
+    transition:border-color .2s, transform .2s;
+  }
+  .service-card:hover{border-color:var(--ice-dim); transform:translateY(-3px);}
+  .service-card h3{
+    font-size:1.5rem; margin:14px 0 10px; font-weight:700;
+  }
+  .service-card p{color:var(--steel); font-size:0.9rem; min-height:56px;}
+  .price{
+    margin-top:18px; padding-top:18px; border-top:1px dashed var(--line);
+    display:flex; align-items:baseline; gap:6px;
+  }
+  .price .from{font-size:0.75rem; color:var(--steel); text-transform:uppercase; letter-spacing:0.08em;}
+  .price .amount{font-family:'Space Mono',monospace; font-size:1.7rem; color:var(--ice); font-weight:700;}
+  .featured{border-color:var(--amber);}
+  .featured .amount{color:var(--amber);}
+  .badge{
+    position:absolute; top:0; right:0;
+    background:var(--amber); color:var(--paper);
+    font-family:'Space Mono',monospace; font-size:0.68rem;
+    padding:5px 12px; border-bottom-left-radius:8px; letter-spacing:0.06em;
+  }
+  @media (max-width:960px){ .services-grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:600px){ .services-grid{grid-template-columns:1fr;} }
+
+  /* ---- Process ---- */
+  .process{background:var(--navy-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .steps{display:grid; grid-template-columns:repeat(4,1fr); gap:0;}
+  .step{position:relative; padding:0 24px 0 0;}
+  .step:not(:last-child)::after{
+    content:""; position:absolute; top:22px; right:-2px; width:100%; height:1px;
+    background:repeating-linear-gradient(90deg, var(--line) 0 6px, transparent 6px 12px);
+  }
+  .step .step-num{
+    font-family:'Space Mono',monospace; font-size:2.2rem; color:var(--ice-dim); font-weight:700;
+  }
+  .step h3{font-size:1.15rem; text-transform:none; font-weight:600; font-family:'Work Sans',sans-serif; margin:10px 0 6px;}
+  .step p{color:var(--steel); font-size:0.88rem;}
+  @media (max-width:820px){ .steps{grid-template-columns:1fr 1fr; gap:32px 24px;} .step::after{display:none;} }
+  @media (max-width:520px){ .steps{grid-template-columns:1fr;} }
+
+  /* ---- Contact / footer ---- */
+  .contact-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:48px; align-items:start;}
+  .contact-card{border:1px solid var(--line); border-radius:10px; padding:32px; background:var(--navy-2);}
+  .contact-row{display:flex; gap:14px; padding:14px 0; border-bottom:1px solid var(--line);}
+  .contact-row:last-child{border-bottom:none;}
+  .contact-row .label{font-family:'Space Mono',monospace; font-size:0.72rem; color:var(--steel); text-transform:uppercase; letter-spacing:0.08em; width:90px; flex-shrink:0; padding-top:2px;}
+  .contact-row .val{font-size:1rem;}
+  .contact-row a.val:hover{color:var(--ice);}
+  .map-box{
+    border:1px solid var(--line); border-radius:10px; overflow:hidden; height:100%; min-height:280px;
+  }
+  .map-box iframe{width:100%; height:100%; min-height:280px; border:0; filter:grayscale(0.4) invert(0.92) contrast(0.9);}
+  @media (max-width:820px){ .contact-grid{grid-template-columns:1fr;} }
+
+  footer{
+    padding:32px 0; border-top:1px solid var(--line);
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;
+    color:var(--steel); font-size:0.85rem;
+  }
+
+  .sr-only{
+    position:absolute; width:1px; height:1px; overflow:hidden;
+    clip:rect(0,0,0,0); white-space:nowrap;
+  }
+  a:focus-visible, button:focus-visible{
+    outline:2px solid var(--ice); outline-offset:3px;
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *{transition:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav wrap">
+    <div class="brand">CMC <span>Performance</span> Cars</div>
+    <nav class="nav-links">
+      <a href="#services">Services &amp; Prices</a>
+      <a href="#process">How It Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="call-pill" href="tel:+447588131003">📞 0758 813 1003</a>
+  </div>
+</header>
+
+<div class="gauge-strip" aria-hidden="true"></div>
+
+<section class="hero">
+  <div class="fins" aria-hidden="true"></div>
+  <div class="wrap" style="position:relative;">
+    <span class="eyebrow">Northampton · Mobile &amp; Workshop AC Service</span>
+    <h1>Feeling the heat?<br>Get <span class="cool">cool air</span> back on the road.</h1>
+    <p class="lead">Car air conditioning regas, leak testing and performance checks in Northampton. Book today and drive comfortable again — same-day slots available.</p>
+    <div class="hero-cta">
+      <a class="btn-primary" href="tel:+447588131003">Book Now — Call 0758 813 1003</a>
+      <a class="btn-secondary" href="#services">See Prices</a>
+    </div>
+    <div class="hero-meta">
+      <div><strong>From £49</strong>AC checks &amp; tests</div>
+      <div><strong>£59</strong>Full gas regas</div>
+      <div><strong>NN5 5AX</strong>27 Ross Road, Northampton</div>
+    </div>
+  </div>
+</section>
+
+<section class="problem">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Why It Matters</span>
+      <h2>Don't suffer in your car</h2>
+      <p>A weak or warm AC system usually isn't fixed by "turning it up" — it needs a proper check.</p>
+    </div>
+    <div class="problem-grid">
+      <div class="problem-card">
+        <span class="num">01</span>
+        <h3>Losing gas over time</h3>
+        <p>AC systems naturally lose refrigerant year on year — that's why the air stops feeling properly cold.</p>
+      </div>
+      <div class="problem-card">
+        <span class="num">02</span>
+        <h3>Hidden leaks</h3>
+        <p>A slow leak can drain your system silently, wearing down the compressor if left unchecked.</p>
+      </div>
+      <div class="problem-card">
+        <span class="num">03</span>
+        <h3>Lost performance</h3>
+        <p>Low pressure or a struggling compressor means longer to cool down and weaker airflow at speed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Services &amp; Prices</span>
+      <h2>Straightforward pricing, no guesswork</h2>
+      <p>All prices in GBP. Final cost confirmed on inspection if extra parts are needed.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card featured">
+        <span class="badge">Most Booked</span>
+        <h3>AC Gas Regas</h3>
+        <p>Full refrigerant recharge to bring your system back to proper cooling power.</p>
+        <div class="price"><span class="from">From</span><span class="amount">£59</span></div>
+      </div>
+      <div class="service-card">
+        <h3>Pressure Check</h3>
+        <p>System pressure test to spot low refrigerant or compressor issues early.</p>
+        <div class="price"><span class="from">From</span><span class="amount">£49</span></div>
+      </div>
+      <div class="service-card">
+        <h3>Leak Test</h3>
+        <p>Full leak detection to find exactly where your system is losing gas.</p>
+        <div class="price"><span class="from">From</span><span class="amount">£49</span></div>
+      </div>
+      <div class="service-card">
+        <h3>Performance Check</h3>
+        <p>Full airflow &amp; cooling performance test, so you know your AC is working as it should.</p>
+        <div class="price"><span class="from">From</span><span class="amount">£49</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Booking</span>
+      <h2>How it works</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="step-num">01</span>
+        <h3>Call or text</h3>
+        <p>Tell us your car and the issue — takes two minutes.</p>
+      </div>
+      <div class="step">
+        <span class="step-num">02</span>
+        <h3>Pick a slot</h3>
+        <p>We'll find a time that works, often same-day.</p>
+      </div>
+      <div class="step">
+        <span class="step-num">03</span>
+        <h3>We check &amp; fix</h3>
+        <p>Pressure test, leak check, and regas as needed.</p>
+      </div>
+      <div class="step">
+        <span class="step-num">04</span>
+        <h3>Drive off cool</h3>
+        <p>Cold air, confirmed performance, fixed price.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Get In Touch</span>
+      <h2>Book your AC service</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="contact-row">
+          <span class="label">Phone</span>
+          <a class="val" href="tel:+447588131003">0758 813 1003</a>
+        </div>
+        <div class="contact-row">
+          <span class="label">Alt. Phone</span>
+          <a class="val" href="tel:+447476224532">0747 622 4532</a>
+        </div>
+        <div class="contact-row">
+          <span class="label">Address</span>
+          <span class="val">27 Ross Road, Northampton, NN5 5AX</span>
+        </div>
+        <div class="contact-row">
+          <span class="label">Area</span>
+          <span class="val">Northampton &amp; surrounding areas</span>
+        </div>
+      </div>
+      <div class="map-box">
+        <iframe
+          title="CMC Performance Cars location map"
+          src="https://www.google.com/maps?q=27+Ross+Road,+Northampton,+NN5+5AX&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <span>© <span id="year"></span> CMC Performance Cars, Northampton</span>
+  <span>Car AC Regas · Pressure &amp; Leak Testing · Performance Checks</span>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
